@@ -58,7 +58,7 @@ flowchart TB
 
 ## Standards
 
-Post-quantum posture aligned with NIST FIPS 203 (ML-KEM) and FIPS 204 (ML-DSA) and the Commercial National Security Algorithm Suite (CNSA) 2.0.
+Post-quantum posture: follows NIST FIPS 203 and FIPS 204; 7fchain uses ML-DSA-65 and ML-KEM-768.
 
 ## Repositories
 
