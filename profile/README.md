@@ -68,11 +68,21 @@ Post-quantum posture: follows NIST FIPS 203 and FIPS 204; 7fchain uses ML-DSA-65
 | [7f-miner-testers](https://github.com/Seven-Fortunas/7f-miner-testers) | 7F Miner, our Windows app for mining the testnet (in testing), and its [test guide](https://github.com/Seven-Fortunas/7f-miner-testers/blob/main/docs/test-guide.md) |
 | [7f-signer](https://github.com/Seven-Fortunas/7f-signer) | The 7F Signer, our post-quantum, air-gapped signing device |
 
-## Connect
+## Official channels
 
-- 🌐 Website: [sevenfortunas.com](https://sevenfortunas.com)
-- 𝕏 X: [@7Fortunas](https://x.com/7Fortunas)
-- 💬 Questions: [7fchain Discussions](https://github.com/Seven-Fortunas/7fchain/discussions)
-- ✉️ Contact: build@sevenfortunas.com
-- 🛡️ Security reports: security@sevenfortunas.com ([security policy](https://github.com/Seven-Fortunas/.github/blob/main/SECURITY.md))
-- 📍 United States
+These are our only official channels and accounts; if a channel or account isn't listed here, it isn't us. Our websites are on sevenfortunas.com and its subdomains. We never DM first, never ask for your seed, recovery phrase, private keys, API keys, passwords or 2FA codes, and never send QR codes to scan, "verify your wallet" links or support tickets.
+
+| Channel | Official link or handle |
+|---|---|
+| 🌐 Website | [sevenfortunas.com](https://sevenfortunas.com) |
+| 🐙 GitHub | [github.com/Seven-Fortunas](https://github.com/Seven-Fortunas) |
+| 💬 Questions | [7fchain Discussions](https://github.com/Seven-Fortunas/7fchain/discussions) |
+| 𝕏 X | [@7Fortunas](https://x.com/7Fortunas) |
+| ⬇️ Downloads | [7fchain releases](https://github.com/Seven-Fortunas/7fchain/releases) · [7F Miner releases](https://github.com/Seven-Fortunas/7f-miner-testers/releases); check the SHA256 |
+| 📰 Miner newsletter | [Sign up](https://forms.gle/wga9GdkRJEdyYCaRA) |
+| 🔑 Testnet invitations and API keys | Sent only by email from mateo@sevenfortunas.com |
+| ✉️ Contact | build@sevenfortunas.com |
+| 🛡️ Security reports | security@sevenfortunas.com ([security policy](https://github.com/Seven-Fortunas/.github/blob/main/SECURITY.md)) |
+| 🙋 Mateo, community support | GitHub [mateo-7f](https://github.com/mateo-7f) · Reddit [u/mateo-7f](https://www.reddit.com/user/mateo-7f/) · Bitcointalk `mateo-7f` |
+
+Seven Fortunas, Inc. · United States
