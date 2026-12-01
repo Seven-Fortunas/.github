@@ -8,7 +8,7 @@ One vertically integrated stack: Layer 1 (L1), Layer 2 (L2), wallet and identity
 
 | I want to… | Go to |
 |---|---|
-| ⛏️ Mine 7fchain on the testnet | [Become a miner](https://github.com/Seven-Fortunas/7fchain/blob/main/docs/become-a-miner.md): free certificate, ordinary computer |
+| ⛏️ Mine 7fchain on the testnet | [Become a miner](https://github.com/Seven-Fortunas/7fchain/blob/main/docs/become-a-miner.md): free certificate by invitation, ordinary computer |
 | ⬇️ Download the node | [Latest testnet release](https://github.com/Seven-Fortunas/7fchain/releases/latest) |
 | 🔎 Watch the network | [Network explorer](https://explore.sevenfortunas.com/) |
 | 📖 Understand why and how | [Mission & Design](https://github.com/Seven-Fortunas/7fchain/blob/main/papers/7fchain-mission-and-design.md), then the [papers](https://github.com/Seven-Fortunas/7fchain/tree/main/papers) |
@@ -22,7 +22,7 @@ One vertically integrated stack: Layer 1 (L1), Layer 2 (L2), wallet and identity
 flowchart TB
     subgraph trust["Trust"]
         direction LR
-        root["Hardware root of trust"] --> ca["Post-quantum certificate authority<br/>ML-DSA-65 X.509"]
+        root["Offline root of trust"] --> ca["Post-quantum certificate authority<br/>ML-DSA-65 X.509"]
     end
     subgraph chain["7F Chain"]
         direction TB
@@ -46,11 +46,11 @@ flowchart TB
 
 **7F Wallet.** Non-custodial wallet for consumer and enterprise use.
 
-**Hardware root of trust.** Every certificate on the network traces back to keys held offline on air-gapped signing devices, and no single holder can act alone. For miners and users, that means certificates can't be forged and no one party can rewrite the network's rules. Every node checks every certificate against trust anchors built into its software. And the root of trust can't touch your funds: no one, the certificate authority included, can move, freeze or seize coins an honest holder owns.
+**Offline root of trust.** Every certificate on the network traces back to keys held offline by separate holders, and no single Root holder can act alone. For miners and users, that means certificates can't be forged and the protocol's limits hold whoever signs. Every node checks every certificate against trust anchors built into its software. And the root of trust can't touch your funds: no one, the certificate authority included, can move, freeze or seize coins an honest holder owns.
 
 ## Who it serves
 
-**Sovereign.** Post-quantum identity for autonomous systems, and compliant, auditable disbursement for agencies and development finance institutions (DFIs).
+**Sovereign.** Post-quantum identity for autonomous systems, and auditable disbursement for agencies and development finance institutions (DFIs).
 
 **Enterprise.** Cross-border business-to-business (B2B) settlement, as rail-as-a-service inside partner banks or enterprise-direct.
 
@@ -66,7 +66,7 @@ Post-quantum posture: follows NIST FIPS 203 and FIPS 204; 7fchain uses ML-DSA-65
 |---|---|
 | [7fchain](https://github.com/Seven-Fortunas/7fchain) | Testnet releases, [miner guides](https://github.com/Seven-Fortunas/7fchain/tree/main/docs), [troubleshooting](https://github.com/Seven-Fortunas/7fchain/blob/main/docs/troubleshooting.md) and the [papers](https://github.com/Seven-Fortunas/7fchain/tree/main/papers) |
 | [7f-miner-testers](https://github.com/Seven-Fortunas/7f-miner-testers) | 7F Miner, our Windows app for mining the testnet (in testing), and its [test guide](https://github.com/Seven-Fortunas/7f-miner-testers/blob/main/docs/test-guide.md) |
-| [7f-signer](https://github.com/Seven-Fortunas/7f-signer) | The 7F Signer, our post-quantum, air-gapped signer for the keys that must not move |
+| [7f-signer](https://github.com/Seven-Fortunas/7f-signer) | The 7F Signer, our post-quantum, air-gapped signing device |
 
 ## Connect
 
