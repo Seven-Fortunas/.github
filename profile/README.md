@@ -78,7 +78,7 @@ These are our only official channels and accounts; if a channel or account isn't
 | 🐙 GitHub | [github.com/Seven-Fortunas](https://github.com/Seven-Fortunas) |
 | 💬 Questions | [7fchain Discussions](https://github.com/Seven-Fortunas/7fchain/discussions) |
 | 𝕏 X | [@7Fortunas](https://x.com/7Fortunas) |
-| 🎧 Discord | [7F Chain server](https://discord.gg/2mxmcxTM5C) |
+| 🎧 Discord | [Seven Fortunas server](https://discord.gg/2mxmcxTM5C) |
 | ⬇️ Downloads | [7fchain releases](https://github.com/Seven-Fortunas/7fchain/releases) · [7F Miner releases](https://github.com/Seven-Fortunas/7f-miner-testers/releases); check the SHA256 |
 | 📘 Miner guides | [7fchain docs](https://github.com/Seven-Fortunas/7fchain/tree/main/docs) |
 | 📰 Miner newsletter | [Sign up](https://forms.gle/wga9GdkRJEdyYCaRA) |
