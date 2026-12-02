@@ -83,6 +83,6 @@ These are our only official channels and accounts; if a channel or account isn't
 | 🔑 Testnet invitations and API keys | Sent only by email from mateo@sevenfortunas.com |
 | ✉️ Contact | build@sevenfortunas.com |
 | 🛡️ Security reports | security@sevenfortunas.com ([security policy](https://github.com/Seven-Fortunas/.github/blob/main/SECURITY.md)) |
-| 🙋 Mateo, community support | GitHub [mateo-7f](https://github.com/mateo-7f) · Reddit [u/mateo-7f](https://www.reddit.com/user/mateo-7f/) · Bitcointalk `mateo-7f` |
+| 🙋 Mateo, community support | GitHub [mateo-7f](https://github.com/mateo-7f) · Reddit [u/mateo-7f](https://www.reddit.com/user/mateo-7f/) · Bitcointalk `mateo-7f` · Libera.Chat IRC `mateo-7f` |
 
 Seven Fortunas, Inc. · United States
