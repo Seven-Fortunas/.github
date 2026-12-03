@@ -75,10 +75,10 @@ These are our only official channels and accounts; if a channel or account isn't
 | Channel | Official link or handle |
 |---|---|
 | 🌐 Website | [sevenfortunas.com](https://sevenfortunas.com) |
-| 🐙 GitHub | [github.com/Seven-Fortunas](https://github.com/Seven-Fortunas) |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Seven-Fortunas/.github/main/profile/icons/github-white.svg"><img src="https://raw.githubusercontent.com/Seven-Fortunas/.github/main/profile/icons/github.svg" width="18" height="18" alt=""></picture> GitHub | [github.com/Seven-Fortunas](https://github.com/Seven-Fortunas) |
 | 💬 Q&A forum | [7fchain Discussions Q&A](https://github.com/Seven-Fortunas/7fchain/discussions/categories/q-a) |
-| ✖️ X | [@7Fortunas](https://x.com/7Fortunas) |
-| 🎧 Discord | [Seven Fortunas server](https://discord.gg/2mxmcxTM5C) |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Seven-Fortunas/.github/main/profile/icons/x-white.svg"><img src="https://raw.githubusercontent.com/Seven-Fortunas/.github/main/profile/icons/x.svg" width="18" height="18" alt=""></picture> X | [@7Fortunas](https://x.com/7Fortunas) |
+| <img src="https://raw.githubusercontent.com/Seven-Fortunas/.github/main/profile/icons/discord.svg" width="18" height="18" alt=""> Discord | [Seven Fortunas server](https://discord.gg/2mxmcxTM5C) |
 | ⬇️ Downloads | [7fchain releases](https://github.com/Seven-Fortunas/7fchain/releases) · [7F Miner releases](https://github.com/Seven-Fortunas/7f-miner-testers/releases); check the SHA256 |
 | 📘 Miner guides | [7fchain docs](https://github.com/Seven-Fortunas/7fchain/tree/main/docs) |
 | 📰 Miner newsletter | [Sign up](https://forms.gle/wga9GdkRJEdyYCaRA) |
